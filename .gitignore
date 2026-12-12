@@ -20,3 +20,7 @@ project-1/
 .DS_Store
 Thumbs.db
 .vscode/settings.json
+
+# Block 2 model labs: solutions and builders stay local until after the sessions
+block-2-models/*-solution.ipynb
+one-off/build_block2_models_*.py
